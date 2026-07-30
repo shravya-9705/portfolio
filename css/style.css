@@ -1,0 +1,1305 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:
+    radial-gradient(circle at top left,
+    rgba(255,255,255,.06),
+    transparent 35%),
+
+    radial-gradient(circle at bottom right,
+    rgba(255,255,255,.04),
+    transparent 40%),
+
+    linear-gradient(180deg,
+    #0a0a0a 0%,
+    #000 50%,
+    #090909 100%);
+
+    color:white;
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+    background-attachment:fixed;
+
+}
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    radial-gradient(circle at 20% 20%,
+    rgba(255,255,255,.04),
+    transparent 30%),
+
+    radial-gradient(circle at 80% 70%,
+    rgba(255,255,255,.03),
+    transparent 35%);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+/* Navigation */
+
+nav{
+    width:92%;
+    height:90px;
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    position:relative;
+}
+
+.logo{
+    font-size:34px;
+    font-weight:800;
+    font-family:'League Spartan',sans-serif;
+    letter-spacing:2px;
+}
+.logo{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:34px;
+
+    font-weight:800;
+
+    font-family:'League Spartan',sans-serif;
+
+    letter-spacing:2px;
+
+    display:inline-block;
+
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:50px;
+
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+}
+nav ul li a.active{
+
+    color:white;
+
+}
+
+nav ul li a{
+
+    color:#777;
+
+    transition:.3s;
+
+}
+
+nav ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:1px;
+
+    background:white;
+
+    transition:.35s;
+
+}
+
+nav ul li a:hover{
+
+    color:white;
+
+}
+
+nav ul li a:hover::after{
+
+    width:100%;
+
+}
+
+nav ul li a:hover{
+
+    color:white;
+
+}
+
+
+/* ---------------- HERO ---------------- */
+
+.hero{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.hero-content{
+
+    width:100%;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    margin-top:160px;
+
+}
+
+.hero-title{
+
+    font-family:'League Spartan',sans-serif;
+
+    font-size:9rem;
+
+    font-weight:800;
+
+    text-align:center;
+
+    letter-spacing:-6px;
+
+    color:#f5f5f5;
+
+    opacity:0;
+
+    transform:translateY(120px);
+
+    filter:blur(12px);
+
+    animation:heroReveal 2s ease-out forwards;
+
+    animation-delay:.8s;
+    margin-bottom:20px;
+
+}
+.hero-line{
+
+    width:120px;
+
+    height:1px;
+
+    background:#555;
+
+    margin:35px auto;
+
+    animation:expand 2s ease;
+
+}
+
+@keyframes expand{
+
+    from{
+
+        width:0;
+
+    }
+
+    to{
+
+        width:120px;
+
+    }
+
+}
+/* Hero Animation */
+
+.fade-up{
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    filter:blur(10px);
+
+    animation:fadeUp 1.8s ease forwards;
+
+}
+
+@keyframes fadeUp{
+
+    0%{
+
+        opacity:0;
+
+        transform:translateY(80px);
+
+        filter:blur(10px);
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+        filter:blur(0);
+
+    }
+
+}
+.hero-subtitle{
+
+    margin-top:30px;
+
+    text-align:center;
+
+    font-size:0.78rem;
+
+    letter-spacing:3px;
+
+    color:#7d7d7d;
+
+    text-transform:uppercase;
+
+    font-weight:300;
+
+    line-height:2;
+
+    min-height:25px;
+
+}
+
+#typed-text::after{
+
+    content:"|";
+
+    animation:blink .8s infinite;
+
+    color:white;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:0;
+
+    }
+
+}
+/* ---------------- ANIMATIONS ---------------- */
+
+@keyframes heroReveal{
+
+    0%{
+
+        opacity:0;
+
+        transform:translateY(120px);
+
+        filter:blur(12px);
+
+    }
+
+    60%{
+
+        opacity:.8;
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+        filter:blur(0);
+
+    }
+
+}
+/* ---------------- PORTFOLIO SECTION ---------------- */
+
+.portfolio{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.portfolio-container{
+
+    width:92%;
+
+    text-align:center;
+
+}
+
+.portfolio-small{
+    font-family:'Poppins',sans-serif;
+    font-size:2rem;
+    letter-spacing:12px;
+    color:#8c8c8c;
+    margin-bottom:10px;
+}
+
+.portfolio-title{
+
+    font-family:'League Spartan',sans-serif;
+
+    font-size:7rem;
+
+    font-weight:800;
+
+    letter-spacing:10px;
+
+    color:#fff;
+
+    text-transform:uppercase;
+
+}
+.portfolio-title{
+
+    animation:portfolioReveal 1.5s ease forwards;
+
+}
+@keyframes portfolioReveal{
+
+    0%{
+
+        opacity:0;
+
+        transform:translateY(80px);
+
+        letter-spacing:40px;
+
+    }
+
+    100%{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+        letter-spacing:8px;
+
+    }
+
+}
+.portfolio-title:hover{
+
+    letter-spacing:15px;
+
+    color:#d6d6d6;
+
+}
+/* ---------------- ABOUT ---------------- */
+
+.about{
+
+    width:100%;
+
+    padding:20px 0 80px;
+
+}
+
+.about-container{
+
+    width:82%;
+
+    margin:auto;
+
+}
+
+.about h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:2.5rem;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    margin-bottom:20px;
+
+}
+
+.about p{
+
+    font-family:'Poppins',sans-serif;
+
+    font-size:1rem;
+
+    line-height:2;
+
+    color:#9d9d9d;
+
+    max-width:620px;
+
+    font-weight:300;
+
+}
+/* ---------------- PROJECTS ---------------- */
+
+.projects{
+
+    padding:120px 0;
+
+}
+
+.projects-container{
+
+    width:82%;
+
+    margin:auto;
+
+}
+
+.projects h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:2.5rem;
+
+    margin-bottom:45px;
+
+}
+
+.project-card{
+
+    background:#111;
+
+    border:1px solid #2a2a2a;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    margin-bottom:30px;
+
+    transition:.35s ease;
+
+}
+
+.project-card:hover{
+
+    border-color:#777;
+
+    transform: translateY(-8px) scale(1.02);
+
+box-shadow: 0 18px 40px rgba(255,255,255,.08);
+
+border-color: #666;
+
+}
+
+.project-card h3{
+
+    font-size:2rem;
+
+    margin-bottom:10px;
+
+}
+
+.project-card p{
+
+    color:#9d9d9d;
+
+    margin-bottom:25px;
+
+}
+
+.project-card a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:500;
+
+}
+.project-number{
+
+    color:#666;
+
+    font-size:1rem;
+
+    letter-spacing:4px;
+
+}
+
+.project-desc{
+
+    color:#b3b3b3;
+
+    margin:18px 0;
+
+    line-height:1.8;
+
+}
+
+.project-tech{
+
+    color:#777;
+
+    letter-spacing:2px;
+
+    margin-bottom:25px;
+
+    font-size:.95rem;
+
+}
+
+.project-links{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+.project-links a{
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.project-links a:hover{
+
+    color:#8f8f8f;
+
+}
+.project-top{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:25px;
+
+}
+
+.project-number{
+
+    color:#777;
+
+    letter-spacing:3px;
+
+}
+
+.project-year{
+
+    color:#555;
+
+}
+
+.project-card{
+
+    background:#0d0d0d;
+
+    border:1px solid #222;
+
+    border-radius:18px;
+
+    padding:40px;
+
+    transition:.4s ease;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#666;
+
+    box-shadow:0 10px 30px rgba(255,255,255,.05);
+
+}
+/* ================= MORE ABOUT ================= */
+
+.more-about{
+
+    width:82%;
+    margin:auto;
+    padding:120px 0;
+
+}
+
+.more-title{
+
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.8rem;
+    text-align:center;
+    margin-bottom:60px;
+    letter-spacing:2px;
+
+}
+
+.more-container{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+
+}
+
+.resume-preview,
+.profile-preview{
+
+    flex:1;
+
+}
+
+.resume-preview img,
+.profile-preview img{
+
+    width:100%;
+    border-radius:16px;
+    border:1px solid #2c2c2c;
+    transition:0.5s ease;
+
+}
+
+/* Resume Hover */
+
+.resume-preview img:hover{
+
+    transform:scale(1.03);
+    border-color:#777;
+    box-shadow:0 0 35px rgba(255,255,255,.08);
+
+}
+
+/* Profile Hover */
+
+.profile-preview img:hover{
+
+    transform:scale(1.03);
+    border-color:#777;
+    box-shadow:0 0 35px rgba(255,255,255,.08);
+
+}
+
+.about-text{
+
+    margin:80px auto 0;
+    max-width:760px;
+    text-align:center;
+
+}
+
+.about-text h3{
+
+    font-family:'Playfair Display',serif;
+    font-size:2.8rem;
+    font-weight:600;
+    letter-spacing:2px;
+    margin-bottom:20px;
+    color:#fff;
+
+}
+
+.about-text p{
+
+    font-family:'Poppins',sans-serif;
+    font-size:1.05rem;
+    line-height:2;
+    color:#9a9a9a;
+    font-weight:300;
+
+}
+/* ---------- CONTACT ---------- */
+
+.contact{
+
+    padding:70px 0 80px;
+
+    text-align:center;
+
+}
+
+.contact-container{
+
+    width:80%;
+
+    margin:auto;
+
+}
+
+.contact h2{
+
+    font-family:'League Spartan',sans-serif;
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+
+}
+
+.contact p{
+
+    color:#999;
+
+    font-size:1rem;
+
+    line-height:1.8;
+
+    margin-bottom:50px;
+
+}
+
+.socials{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    margin-bottom:70px;
+
+}
+
+.socials a{
+
+    text-decoration:none;
+
+    color:white;
+
+    letter-spacing:2px;
+
+    transition:.3s;
+
+}
+
+.socials a:hover{
+
+    color:#888;
+
+}
+
+.contact h4{
+
+    color:#555;
+
+    font-size:.9rem;
+
+    font-weight:300;
+
+}
+/* ---------- LOADER ---------- */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#000;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    transition:opacity .8s ease;
+
+}
+
+#loader h1{
+
+    font-family:'League Spartan',sans-serif;
+
+    font-size:5rem;
+
+    letter-spacing:4px;
+
+}
+
+#loader p{
+
+    margin-top:15px;
+
+    color:#888;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+}
+/* ---------- SCROLL ANIMATION ---------- */
+
+.hidden{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    filter:blur(8px);
+
+    transition:1.2s ease;
+
+}
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+    filter:blur(0);
+
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+/* ================= TECH STACK ================= */
+
+.skills{
+
+    padding:120px 0;
+
+}
+
+.skills-container{
+
+    width:82%;
+    margin:auto;
+
+}
+
+.skills-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+
+}
+
+.skill-box{
+
+    background:#111;
+    border:1px solid #2a2a2a;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    transition:.3s;
+
+}
+
+.skill-box:hover{
+
+    transform:translateY(-5px);
+    border-color:#777;
+
+}
+.scroll-indicator{
+
+    margin-top:70px;
+
+    text-align:center;
+
+    color:#666;
+
+    letter-spacing:4px;
+
+    font-size:.8rem;
+
+}
+
+.scroll-indicator span{
+
+    display:block;
+
+    margin-top:10px;
+
+    animation:bounce 1.8s infinite;
+
+}
+
+@keyframes bounce{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(10px);
+
+    }
+
+}
+.about,
+.projects,
+.skills,
+.more-about,
+.contact{
+
+    border-top:1px solid #1a1a1a;
+
+}
+/* ================= FOOTER ================= */
+
+.footer-line{
+
+    width:85%;
+
+    height:1px;
+
+    background:#222;
+
+    margin:80px auto 40px;
+
+}
+
+footer{
+
+    width:85%;
+
+    margin:0 auto 40px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+footer p{
+
+    color:#666;
+
+    font-size:.9rem;
+
+    letter-spacing:1px;
+
+}
+/* ================= BACKGROUND GLOW ================= */
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:700px;
+
+    height:700px;
+
+    top:-200px;
+
+    left:-200px;
+
+    background:radial-gradient(circle,
+    rgba(255,255,255,.08),
+    transparent 70%);
+
+    filter:blur(80px);
+
+    animation:glowMove 20s ease-in-out infinite;
+
+    pointer-events:none;
+
+    z-index:-2;
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:600px;
+
+    height:600px;
+
+    bottom:-250px;
+
+    right:-200px;
+
+    background:radial-gradient(circle,
+    rgba(255,255,255,.05),
+    transparent 70%);
+
+    filter:blur(90px);
+
+    animation:glowMove2 24s ease-in-out infinite;
+
+    pointer-events:none;
+
+    z-index:-2;
+
+}
+
+@keyframes glowMove{
+
+    0%{
+
+        transform:translate(0,0);
+
+    }
+
+    50%{
+
+        transform:translate(180px,120px);
+
+    }
+
+    100%{
+
+        transform:translate(0,0);
+
+    }
+
+}
+
+@keyframes glowMove2{
+
+    0%{
+
+        transform:translate(0,0);
+
+    }
+
+    50%{
+
+        transform:translate(-150px,-100px);
+
+    }
+
+    100%{
+
+        transform:translate(0,0);
+
+    }
+
+}
+/* ================= CUSTOM CURSOR ================= */
+
+.cursor{
+
+    width:20px;
+    height:20px;
+
+    border:1px solid rgba(255,255,255,.7);
+
+    border-radius:50%;
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    transform:translate(-50%,-50%);
+
+    pointer-events:none;
+
+    transition:transform .15s ease;
+
+    z-index:99999;
+
+}
+/* ================= MOBILE ================= */
+
+@media (max-width:768px){
+
+nav{
+
+    width:95%;
+    height:70px;
+
+}
+
+nav ul{
+
+    display:none;
+
+}
+
+.hero-title{
+
+    font-size:4rem;
+
+    letter-spacing:-2px;
+
+}
+
+.hero-subtitle{
+
+    font-size:.65rem;
+
+    letter-spacing:1px;
+
+    padding:0 20px;
+
+}
+
+.portfolio-title{
+
+    font-size:3.5rem;
+
+    letter-spacing:5px;
+
+}
+
+.portfolio-small{
+
+    font-size:1.2rem;
+
+    letter-spacing:8px;
+
+}
+
+.about-container,
+.projects-container,
+.skills-container,
+.contact-container{
+
+    width:90%;
+
+}
+
+.more-container{
+
+    flex-direction:column;
+
+}
+
+.skills-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.contact h2{
+
+    font-size:2.5rem;
+
+}
+
+footer{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:10px;
+
+}
+
+}
+.resume-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+.resume-btn{
+
+    padding:12px 24px;
+
+    border:1px solid #555;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:.85rem;
+
+    letter-spacing:2px;
+
+    transition:.3s ease;
+
+    border-radius:8px;
+
+}
+
+.resume-btn:hover{
+
+    background:white;
+
+    color:black;
+
+    transform:translateY(-3px);
+
+}
