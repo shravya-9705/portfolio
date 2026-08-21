@@ -1294,4 +1294,16 @@ footer{
 
     transform:translateY(-3px);
 
+}/* FINAL HERO + PORTFOLIO SPACING */
+
+.hero{
+    height:70vh !important;
+}
+
+.hero-content{
+    margin-top:100px;
+}
+
+.portfolio{
+    min-height:70vh !important;
 }
