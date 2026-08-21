@@ -1306,4 +1306,23 @@ footer{
 
 .portfolio{
     min-height:70vh !important;
+}/* ---------- MOBILE HERO + PORTFOLIO ---------- */
+
+@media (max-width: 768px){
+
+    .hero{
+        height:65vh !important;
+        min-height:0 !important;
+    }
+
+    .hero-content{
+        margin-top:60px !important;
+    }
+
+    .portfolio{
+        min-height:55vh !important;
+        height:auto !important;
+        padding:40px 20px !important;
+    }
+
 }
