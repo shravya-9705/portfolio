@@ -187,7 +187,7 @@ nav ul li a:hover{
     align-items:center;
     justify-content:center;
 
-    margin-top:160px;
+    margin-top:0;
 
 }
 
@@ -1168,6 +1168,29 @@ body::after{
 /* ================= MOBILE ================= */
 
 @media (max-width:768px){
+    @media (max-width: 768px) {
+
+    .achievement-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 25px;
+    }
+
+    .achievement-image {
+        width: 200px;
+        height: 140px;
+    }
+
+    .achievements {
+        padding: 80px 0;
+    }
+
+    .achievements-container {
+        width: 88%;
+    }
+
+}
 
 nav{
 
@@ -1293,36 +1316,594 @@ footer{
     color:black;
 
     transform:translateY(-3px);
+}
 
-}/* FINAL HERO + PORTFOLIO SPACING */
+.certificates-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+}/* ================= HERO + PORTFOLIO SPACING ================= */
 
 .hero{
-    height:70vh !important;
+    height:35vh;
 }
 
 .hero-content{
-    margin-top:100px;
+    margin-top:0;
 }
 
 .portfolio{
-    min-height:70vh !important;
-}/* ---------- MOBILE HERO + PORTFOLIO ---------- */
+    min-height:auto;
+    padding:25px 0 70px;
+}
 
-@media (max-width: 768px){
+/* ================= CERTIFICATES ================= */
+
+.certificates,
+.achievements{
+
+    padding:120px 0;
+
+    border-top:1px solid #1a1a1a;
+
+}
+
+.certificates-container,
+.achievements-container{
+
+    width:82%;
+
+    margin:auto;
+
+}
+
+.certificates h2,
+.achievements h2{
+
+    font-family:'Cormorant Garamond',serif;
+
+    font-size:2.8rem;
+
+    letter-spacing:2px;
+
+    margin-bottom:50px;
+
+}
+
+
+/* ---------- CERTIFICATE CARDS ---------- */
+
+.certificates-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.certificate-card{
+
+    background:#0d0d0d;
+
+    border:1px solid #252525;
+
+    border-radius:16px;
+
+    padding:35px;
+
+    min-height:190px;
+
+    transition:.4s ease;
+
+}
+
+.certificate-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#666;
+
+    box-shadow:0 10px 30px rgba(255,255,255,.05);
+
+}
+
+.certificate-card h3{
+
+    font-size:1.3rem;
+
+    margin-bottom:12px;
+
+}
+
+.certificate-card p{
+
+    color:#999;
+
+    line-height:1.7;
+
+    margin-bottom:20px;
+
+}
+
+.certificate-card span{
+
+    color:#666;
+
+    font-size:.85rem;
+
+    letter-spacing:1px;
+
+}
+
+
+/* ---------- ACHIEVEMENTS ---------- */
+
+.achievement-list{
+
+    border-top:1px solid #252525;
+
+}
+
+.achievement-item{
+
+    display:flex;
+
+    gap:35px;
+
+    padding:30px 0;
+
+    border-bottom:1px solid #252525;
+
+    transition:.3s ease;
+
+}
+
+.achievement-item:hover{
+
+    padding-left:15px;
+
+}
+
+.achievement-item > span{
+
+    color:#666;
+
+    letter-spacing:3px;
+
+}
+
+.achievement-item h3{
+
+    font-size:1.4rem;
+
+    margin-bottom:8px;
+
+}
+
+.achievement-item p{
+
+    color:#888;
+
+    line-height:1.7;
+
+}/* ================= ACHIEVEMENTS ================= */
+
+.achievements {
+    width: 100%;
+    padding: 120px 0;
+    border-top: 1px solid #1c1c1c;
+}
+
+.achievements-container {
+    width: 82%;
+    margin: auto;
+}
+
+.achievements h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+}
+
+
+/* ACHIEVEMENT CARD */
+
+.achievement-card {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+
+    padding: 35px;
+
+    background: #0d0d0d;
+    border: 1px solid #252525;
+    border-radius: 16px;
+
+    transition: .4s ease;
+}
+
+.achievement-card:hover {
+    border-color: #555;
+    transform: translateY(-5px);
+}
+
+
+/* SMALL TRAINING IMAGE */
+
+.achievement-image {
+    width: 240px;
+    height: 170px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #2c2c2c;
+}
+
+.achievement-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: .4s ease;
+}
+
+.achievement-card:hover .achievement-image img {
+    transform: scale(1.04);
+}
+
+
+/* TEXT */
+
+.achievement-content {
+    flex: 1;
+}
+
+.achievement-number {
+    color: #666;
+    font-size: .8rem;
+    letter-spacing: 3px;
+}
+
+.achievement-content h3 {
+    font-size: 1.6rem;
+    margin: 12px 0;
+}
+
+.achievement-content p {
+    max-width: 650px;
+
+    color: #999;
+
+    line-height: 1.8;
+
+    font-size: .95rem;
+}/* =====================================================
+   CERTIFICATES SECTION
+   ===================================================== */
+
+.certificates {
+    width: 100%;
+    padding: 100px 0 90px;
+    border-top: 1px solid #202020;
+    background: #0a0a0a;
+}
+
+.certificates-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   CERTIFICATE HEADING
+   ===================================================== */
+
+.certificate-heading {
+    text-align: center;
+    margin-bottom: 58px;
+}
+
+.certificate-heading p {
+    margin: 0 0 8px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    letter-spacing: 7px;
+
+    color: #888;
+}
+
+.certificate-heading h2 {
+    margin: 0;
+
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 54px;
+
+    font-weight: 500;
+
+    letter-spacing: 5px;
+
+    color: #f2f2f2;
+}
+
+.certificate-heading-line {
+    width: 55px;
+    height: 2px;
+
+    margin: 24px auto 0;
+
+    background: #555;
+}
+
+
+/* =====================================================
+   CERTIFICATE GRID
+   ===================================================== */
+
+.certificates-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 27px;
+}
+
+
+/* =====================================================
+   CERTIFICATE CARD
+   ===================================================== */
+
+.certificate-card {
+    width: 100%;
+
+    min-height: 350px;
+
+    padding: 25px 20px 20px;
+
+    box-sizing: border-box;
+
+    display: flex;
+    flex-direction: column;
+
+    background: #111;
+
+    border: 1px solid #2b2b2b;
+
+    border-radius: 15px;
+
+    transition: transform .4s ease,
+                border-color .4s ease,
+                box-shadow .4s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #505050;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .45);
+}
+
+
+/* =====================================================
+   SMALL CERTIFICATE IMAGE
+   ===================================================== */
+
+.certificate-image {
+    width: 100%;
+
+    height: 128px;
+
+    margin-bottom: 25px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: #151515;
+
+    border-radius: 5px;
+}
+
+.certificate-image img {
+    width: 90%;
+
+    height: 100%;
+
+    object-fit: contain;
+
+    display: block;
+
+    transition: transform .4s ease;
+}
+
+.certificate-card:hover .certificate-image img {
+    transform: scale(1.03);
+}
+
+
+/* =====================================================
+   CERTIFICATE TEXT
+   ===================================================== */
+
+.certificate-info {
+    flex: 1;
+}
+
+.certificate-info h3 {
+    margin: 0 0 12px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    color: #f3f3f3;
+}
+
+.certificate-info p {
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    color: #aaa;
+}
+
+
+/* =====================================================
+   BOTTOM YEAR
+   ===================================================== */
+
+.certificate-bottom {
+    width: 100%;
+
+    margin-top: 24px;
+
+    padding-top: 16px;
+
+    border-top: 1px solid #3a3a3a;
+}
+
+.certificate-bottom span {
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    color: #aaa;
+}
+
+
+/* =====================================================
+   INFOSYS COMING SOON
+   ===================================================== */
+
+.infosys-placeholder {
+    background: #151515;
+}
+
+.placeholder-icon {
+    width: 70px;
+    height: 70px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 50px;
+
+    font-weight: 200;
+
+    color: #666;
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .certificates-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .certificates {
+        padding: 75px 0;
+    }
+
+    .certificates-container {
+        width: 88%;
+    }
+
+    .certificate-heading {
+        margin-bottom: 40px;
+    }
+
+    .certificate-heading h2 {
+        font-size: 38px;
+        letter-spacing: 3px;
+    }
+
+    .certificate-heading p {
+        font-size: 14px;
+        letter-spacing: 6px;
+    }
+
+    .certificates-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .certificate-card {
+        min-height: 340px;
+    }
+
+    .certificate-image {
+        height: 150px;
+    }
+
+}
+
+/* ================= MOBILE HERO ================= */
+
+@media (max-width:768px){
 
     .hero{
-        height:65vh !important;
-        min-height:0 !important;
+        height:45vh;
     }
 
     .hero-content{
-        margin-top:60px !important;
+        margin-top:0;
+    }
+
+    .hero-title{
+        font-size:4rem;
+        letter-spacing:-2px;
+        margin-bottom:15px;
     }
 
     .portfolio{
-        min-height:55vh !important;
-        height:auto !important;
-        padding:40px 20px !important;
+        min-height:auto;
+        padding:20px 20px 50px;
+    }
+
+    .portfolio-small{
+        margin-bottom:5px;
+    }
+
+    .portfolio-title{
+        margin-top:0;
     }
 
 }
