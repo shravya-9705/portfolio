@@ -549,17 +549,17 @@ nav ul li a.active::after {
 
 .portfolio-small {
     font-family: 'Poppins', sans-serif;
-    font-size: 2rem;
-    letter-spacing: 12px;
+    font-size: 1.3rem;
+    letter-spacing: 7px;
     color: #8c8c8c;
     margin: 0 0 4px;
 }
 
 .portfolio-title {
     font-family: 'League Spartan', sans-serif;
-    font-size: 7rem;
+    font-size: 4.5rem;
     font-weight: 800;
-    letter-spacing: 8px;
+    letter-spacing: 7px;
     line-height: 1;
     color: #fff;
     text-transform: uppercase;
@@ -623,84 +623,95 @@ nav ul li a.active::after {
 
 /* ================= PROJECTS ================= */
 
+/* ================= PROJECTS ================= */
+
 .projects {
-    padding: 120px 0;
-    border-top: 1px solid #1a1a1a;
+    width: 100%;
+    padding: 100px 0;
+    border-top: 1px solid #202020;
 }
 
 .projects-container {
     width: 82%;
+    max-width: 1400px;
     margin: auto;
 }
 
-.projects h2 {
-    margin-bottom: 45px;
+.projects-container > h2 {
+    text-align: left;
+    font-size: 3.5rem;
+    letter-spacing: 8px;
+    margin-bottom: 70px;
 }
 
+/* Project Card */
 .project-card {
+    width: 100%;
+    padding: 35px 40px;
     background: #0d0d0d;
-    border: 1px solid #222;
-    border-radius: 18px;
-    padding: 40px;
+    border: 1px solid #242424;
+    border-radius: 16px;
     margin-bottom: 30px;
-    transition: .4s ease;
+    box-sizing: border-box;
+    transition: 0.4s ease;
 }
 
 .project-card:hover {
-    transform: translateY(-10px) scale(1.01);
-    border-color: #666;
-    box-shadow: 0 10px 30px rgba(255,255,255,.05);
+    border-color: #555;
+    transform: translateY(-5px);
 }
 
 .project-top {
     display: flex;
     justify-content: space-between;
-    margin-bottom: 25px;
+    align-items: center;
+    margin-bottom: 35px;
 }
 
-.project-number {
-    color: #777;
+.project-number,
+.project-year {
+    color: #666;
+    font-size: 0.85rem;
     letter-spacing: 3px;
 }
 
-.project-year {
-    color: #555;
-}
-
 .project-card h3 {
-    font-size: 2rem;
-    margin-bottom: 10px;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #f5f5f5;
 }
 
 .project-desc {
-    color: #b3b3b3;
-    margin: 18px 0;
+    max-width: 1100px;
+    color: #999;
+    font-size: 1rem;
     line-height: 1.8;
+    margin-bottom: 25px;
 }
 
 .project-tech {
-    color: #777;
-    letter-spacing: 2px;
-    margin-bottom: 25px;
-    font-size: .95rem;
+    color: #888;
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
 }
 
 .project-links {
     display: flex;
-    gap: 30px;
+    gap: 25px;
 }
 
 .project-links a {
+    color: #f5f5f5;
     text-decoration: none;
-    color: white;
+    font-size: 0.95rem;
     font-weight: 500;
-    transition: .3s;
+    transition: 0.3s ease;
 }
 
 .project-links a:hover {
-    color: #8f8f8f;
+    color: #999;
 }
-
 /* ================= MORE ABOUT ================= */
 
 .more-about {
@@ -3026,4 +3037,47 @@ footer{
     min-height: auto !important;
     padding-top: 0 !important;
     margin-top: -20px !important;
+}@media (max-width: 768px) {
+
+    .projects {
+        padding: 70px 0;
+    }
+
+    .projects-container {
+        width: 90%;
+    }
+
+    .projects-container > h2 {
+        font-size: 2.3rem;
+        letter-spacing: 5px;
+        margin-bottom: 45px;
+    }
+
+    .project-card {
+        padding: 25px 22px;
+        margin-bottom: 25px;
+    }
+
+    .project-top {
+        margin-bottom: 25px;
+    }
+
+    .project-card h3 {
+        font-size: 1.8rem;
+        margin-bottom: 18px;
+    }
+
+    .project-desc {
+        font-size: 0.9rem;
+        line-height: 1.7;
+    }
+
+    .project-tech {
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+    }
+
+    .project-links {
+        gap: 18px;
+    }
 }
